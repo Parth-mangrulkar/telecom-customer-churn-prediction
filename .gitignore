@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.vscode/
+
+# Dataset: users download it themselves (see README)
+data/*.csv
+
+# Trained model is reproducible via `python -m src.train`
+models/*.joblib
